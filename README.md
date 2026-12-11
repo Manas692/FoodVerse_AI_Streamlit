@@ -28,3 +28,5 @@ If Python 3.14 dependency wheels are unavailable on your computer, install Pytho
 
 ## Important limitations
 Nutrition values are estimates. Images cannot establish that food is microbiologically safe or detect toxins. Hygiene review is not a legal inspection or certification. Meal planning is educational and not medical advice.
+
+http://localhost:8501
